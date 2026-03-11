@@ -1,0 +1,30 @@
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### VS Code ###
+.vscode/
+
+# Auth — never commit your token
+auth_key.secret
+
+# Python bytecode
+*.pyc
+__pycache__/
+
+# App state (generated at runtime)
+config.json
+failed_downloads.json
+error.log
+
+# Downloaded audio
+*.aiff
+*.wav
+
+# MacOS files
+.DS_Store
