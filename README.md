@@ -36,12 +36,17 @@ Install Python dependencies:
 pip install -r requirements.txt
 ```
 
-Install system dependencies (macOS with Homebrew):
+Install system dependencies:
 
+- Homebrew
 ```bash
 brew install ffmpeg yt-dlp
 ```
 
+- Winget
+```bash
+winget install Gyan.FFmpeg yt-dlp.yt-dlp
+```
 ---
 
 ## Setup
